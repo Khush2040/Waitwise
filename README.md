@@ -91,11 +91,6 @@ The homepage is designed and tested for:
 
 The layout is responsive and designed to avoid horizontal scrolling across the target screen sizes.
 
-## Challenge
-
-Built for the **Acdyon Technologies Frontend Challenge - Part 2: The Premium Home Page**.
-
-The challenge focuses on frontend craft, product thinking, responsive implementation, meaningful interaction, honesty, and the ability to explain engineering and design decisions.
 
 ## Project Structure
 
