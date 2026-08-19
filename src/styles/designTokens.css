@@ -1,0 +1,32 @@
+/* src/styles/designTokens.css */
+/* Color palette */
+:root {
+  --bg-primary: #faf8f5; /* warm neutral */
+  --text-primary: #111111; /* deep ink */
+  --accent-waitwise: #d97a5c; /* warm terracotta (example) */
+  --status-success: #28a745; /* calm green */
+  --status-warning: #d97706; /* amber */
+}
+
+/* Typography */
+/* Import Inter font in index.html or via @import */
+
+/* Spacing scale (example) */
+:root {
+  --space-0: 0px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+}
+
+/* Utility classes (optional) */
+.bg-primary { background-color: var(--bg-primary); }
+.text-primary { color: var(--text-primary); }
+.text-accent { color: var(--accent-waitwise); }
+.border-accent { border-color: var(--accent-waitwise); }
